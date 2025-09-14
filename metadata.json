@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Image Magic",
+  "description": "An application showcasing the image editing power of Gemini's 'nano banana' model. Upload an image, provide a text prompt, and watch the AI work its magic to generate a new, edited version.",
+  "requestFramePermissions": []
+}
